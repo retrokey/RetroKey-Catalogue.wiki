@@ -13,4 +13,4 @@ Finally run all SQLs from the "SQLs" folder in your database and everything shou
 ```
 
 ### Downloads
-> [Click here to download the Full RetroKey-Catalogue r1 project](https://bit.ly/retrokey-catalogue).
+> [Click here to download the Full RetroKey-Catalogue r1 project](https://bit.ly/retro-catalogue).
